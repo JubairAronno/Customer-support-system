@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Customer Support</title>
+  <!-- Google Fonts (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo-icon">AI</div>
+      <div class="logo-text">AI <span>Support</span></div>
+    </div>
+    <button class="new-chat-btn" id="newChatBtn"><i class="fas fa-plus"></i><span class="new-chat-text">New Chat</span></button>
+    <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchInput" placeholder="Search conversations..." /></div>
+    <div class="convo-list" id="convoList"></div>
+    <div class="sidebar-footer">
+      <div class="menu-item" id="settingsBtn"><i class="fas fa-cog"></i><span>Settings</span></div>
+      <div class="profile-row">
+        <div class="profile-avatar">GU</div>
+        <div class="profile-details"><div class="profile-name">Guest User</div><div class="profile-role">Live Chat</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CHAT -->
+  <section class="main-chat" id="mainChat">
+    <div class="chat-topbar">
+      <div class="left"><h2 id="chatTitle">AI Support</h2><div class="status"><span class="dot"></span> Online</div></div>
+      <div class="right"><i class="fas fa-bell" id="bellBtn"></i></div>
+    </div>
+    <div class="messages-container" id="messagesContainer">
+      <div class="empty-state" id="emptyState">
+        <div class="avatar-circle">AI</div>
+        <h2>AI Customer Support</h2>
+        <p>Ask me about:</p>
+        <div class="quick-actions">
+          <div class="quick-action" data-text="I need help with my delivery"><i class="fas fa-box"></i> Delivery</div>
+          <div class="quick-action" data-text="I have a payment issue"><i class="fas fa-credit-card"></i> Payment</div>
+          <div class="quick-action" data-text="I want to request a refund"><i class="fas fa-undo-alt"></i> Refund</div>
+          <div class="quick-action" data-text="I need technical support"><i class="fas fa-tools"></i> Technical</div>
+        </div>
+      </div>
+    </div>
+    <div class="input-area">
+      <div class="input-container" id="inputContainer">
+        <div class="input-actions-left">
+          <button id="attachBtn"><i class="fas fa-paperclip"></i></button>
+          <button id="emojiBtn"><i class="fas fa-smile"></i></button>
+        </div>
+        <textarea id="chatInput" rows="1" placeholder="Message AI Customer Support..."></textarea>
+        <div class="input-actions-right">
+          <button id="micBtn"><i class="fas fa-microphone"></i></button>
+          <button class="send-btn" id="sendBtn"><i class="fas fa-arrow-up"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="chat-footer">Powered by <span>OpenRouter</span> · Developed by <span>Jubaer Ahmed Aronno</span></div>
+  </section>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="settingsModal">
+  <div class="modal-content">
+    <h3>Settings</h3>
+    <label>Display name</label><input type="text" value="Guest User" />
+    <label>Email</label><input type="email" placeholder="Enter your email" />
+    <div class="modal-actions"><button class="btn-secondary" id="closeModalBtn">Cancel</button><button class="btn-primary">Save</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Message sent</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,502 @@
+[
+  {
+    "question": "What is your refund policy?",
+    "keywords": ["refund", "money back", "return", "refund policy"],
+    "answer": "Refunds are available within 30 days of purchase. Products must be unused and returned in their original packaging."
+  },
+  {
+    "question": "How can I request a refund?",
+    "keywords": ["request refund", "refund request", "money back"],
+    "answer": "To request a refund, log in to your account, open your order, and select Request Refund."
+  },
+  {
+    "question": "How long does a refund take?",
+    "keywords": ["refund time", "refund status", "refund processing"],
+    "answer": "Approved refunds are typically processed within 5–7 business days."
+  },
+  {
+    "question": "Can I return a product?",
+    "keywords": ["return product", "return item", "return policy"],
+    "answer": "Yes. Products can be returned within 30 days if they meet our return policy."
+  },
+  {
+    "question": "Can I exchange a product?",
+    "keywords": ["exchange", "replace product", "swap item"],
+    "answer": "Yes. Exchanges are available for eligible products within 30 days of delivery."
+  },
+  {
+    "question": "My product arrived damaged.",
+    "keywords": ["damaged", "broken", "defective", "cracked"],
+    "answer": "We're sorry about that. Please upload photos of the damaged product and packaging to start a replacement or refund."
+  },
+  {
+    "question": "I received the wrong product.",
+    "keywords": ["wrong product", "incorrect item", "wrong order"],
+    "answer": "Please contact support with your order number and photos. We'll arrange a replacement as quickly as possible."
+  },
+  {
+    "question": "An item is missing from my order.",
+    "keywords": ["missing item", "missing product", "item missing"],
+    "answer": "Please report missing items within 7 days of delivery so we can investigate and resolve the issue."
+  },
+  {
+    "question": "How can I cancel my order?",
+    "keywords": ["cancel order", "order cancellation"],
+    "answer": "Orders can be cancelled before they are shipped by visiting the Orders page in your account."
+  },
+  {
+    "question": "Can I modify my order?",
+    "keywords": ["change order", "edit order", "modify order"],
+    "answer": "You can modify your order before it enters the shipping process."
+  },
+  {
+    "question": "Where is my order?",
+    "keywords": ["order status", "track order", "where is my order"],
+    "answer": "You can track your order using the tracking link available in your order details."
+  },
+  {
+    "question": "How do I track my shipment?",
+    "keywords": ["tracking", "track shipment", "parcel tracking"],
+    "answer": "Tracking information becomes available once your order has been shipped."
+  },
+  {
+    "question": "How long does delivery take?",
+    "keywords": ["delivery", "shipping time", "arrival"],
+    "answer": "Standard delivery takes 3–5 business days, while express shipping takes 1–2 business days."
+  },
+  {
+    "question": "My delivery is delayed.",
+    "keywords": ["late delivery", "delayed", "shipment delayed"],
+    "answer": "Delivery delays may occur due to weather or courier issues. Please check your tracking information for updates."
+  },
+  {
+    "question": "What are your shipping charges?",
+    "keywords": ["shipping cost", "delivery fee", "shipping fee"],
+    "answer": "Shipping charges are calculated during checkout based on your location and shipping method."
+  },
+  {
+    "question": "Do you offer free shipping?",
+    "keywords": ["free shipping", "shipping offer"],
+    "answer": "Free shipping is available on qualifying orders during eligible promotions."
+  },
+  {
+    "question": "Do you ship internationally?",
+    "keywords": ["international shipping", "overseas delivery", "global shipping"],
+    "answer": "Yes. International shipping is available to selected countries."
+  },
+  {
+    "question": "Can I change my shipping address?",
+    "keywords": ["change address", "shipping address", "update address"],
+    "answer": "Shipping addresses can be updated before the order is dispatched."
+  },
+  {
+    "question": "My package shows delivered but I didn't receive it.",
+    "keywords": ["delivered not received", "missing package", "package missing"],
+    "answer": "Please check with neighbours or your local courier. If you still cannot locate the package, contact support."
+  },
+  {
+    "question": "What happens if I miss my delivery?",
+    "keywords": ["missed delivery", "delivery attempt"],
+    "answer": "The courier may attempt another delivery or leave collection instructions."
+  },
+  {
+    "question": "Can I schedule my delivery?",
+    "keywords": ["delivery schedule", "delivery date", "choose delivery"],
+    "answer": "Scheduled delivery is available in selected regions during checkout."
+  },
+  {
+    "question": "Can I collect my order from a store?",
+    "keywords": ["store pickup", "click and collect", "pickup"],
+    "answer": "Store pickup is available at participating locations."
+  },
+  {
+    "question": "Do you provide order confirmation?",
+    "keywords": ["order confirmation", "confirmation email"],
+    "answer": "Yes. An order confirmation email is sent immediately after your purchase."
+  },
+  {
+    "question": "How do I download my invoice?",
+    "keywords": ["invoice", "receipt", "billing document"],
+    "answer": "Invoices can be downloaded from the Orders section of your account."
+  },
+  {
+    "question": "Can I place a preorder?",
+    "keywords": ["preorder", "pre-order", "reserve product"],
+    "answer": "Yes. Pre-orders are available for selected upcoming products and will ship once stock becomes available."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "keywords": ["payment", "payment methods", "visa", "mastercard", "bkash", "nagad", "rocket"],
+    "answer": "We accept Visa, MasterCard, American Express, bKash, Nagad, Rocket and selected digital wallets."
+  },
+  {
+    "question": "My payment failed.",
+    "keywords": ["payment failed", "transaction failed", "unable to pay"],
+    "answer": "Please verify your payment details, ensure sufficient funds are available, and try again. If the issue continues, contact your payment provider."
+  },
+  {
+    "question": "I was charged twice.",
+    "keywords": ["double payment", "charged twice", "duplicate payment"],
+    "answer": "If you believe you were charged twice, please contact support with your order number and payment receipt."
+  },
+  {
+    "question": "Why was my card declined?",
+    "keywords": ["card declined", "declined payment", "credit card"],
+    "answer": "Cards may be declined due to insufficient funds, incorrect details, or bank security checks. Please contact your bank for more information."
+  },
+  {
+    "question": "Can I pay with cash on delivery?",
+    "keywords": ["cash on delivery", "cod", "pay on delivery"],
+    "answer": "Cash on Delivery is available for selected locations and eligible orders."
+  },
+  {
+    "question": "Do you offer EMI?",
+    "keywords": ["emi", "installment", "monthly payment"],
+    "answer": "EMI options are available for selected banks and eligible purchases."
+  },
+  {
+    "question": "Can I use multiple payment methods?",
+    "keywords": ["multiple payment", "split payment", "two cards"],
+    "answer": "Currently, only one payment method can be used per order."
+  },
+  {
+    "question": "Can I save my payment information?",
+    "keywords": ["save card", "saved payment", "payment information"],
+    "answer": "Yes. You can securely save your payment method for faster future purchases."
+  },
+  {
+    "question": "How do I use a promo code?",
+    "keywords": ["promo code", "coupon", "discount code"],
+    "answer": "Enter your promo code during checkout before completing your payment."
+  },
+  {
+    "question": "My coupon is not working.",
+    "keywords": ["coupon issue", "promo invalid", "discount not working"],
+    "answer": "Please verify the coupon's expiry date, eligibility requirements and spelling."
+  },
+  {
+    "question": "Can I use more than one coupon?",
+    "keywords": ["multiple coupons", "stack coupons", "combine coupons"],
+    "answer": "Only one coupon or promotional code can be applied per order unless otherwise stated."
+  },
+  {
+    "question": "Do you sell gift cards?",
+    "keywords": ["gift card", "gift voucher"],
+    "answer": "Yes. Digital gift cards are available in multiple denominations."
+  },
+  {
+    "question": "How do I redeem a gift card?",
+    "keywords": ["redeem gift card", "use gift card"],
+    "answer": "Gift cards can be redeemed during checkout by entering the gift card code."
+  },
+  {
+    "question": "How do I create an account?",
+    "keywords": ["create account", "register", "sign up"],
+    "answer": "Click the Sign Up button and complete the registration form with your details."
+  },
+  {
+    "question": "I cannot log into my account.",
+    "keywords": ["login issue", "cannot login", "sign in problem"],
+    "answer": "Please verify your email and password. If the issue continues, reset your password."
+  },
+  {
+    "question": "How do I reset my password?",
+    "keywords": ["forgot password", "reset password", "password recovery"],
+    "answer": "Click Forgot Password on the login page and follow the instructions sent to your registered email."
+  },
+  {
+    "question": "My account is locked.",
+    "keywords": ["account locked", "locked account"],
+    "answer": "Accounts may be temporarily locked after multiple failed login attempts. Please wait a few minutes or contact support."
+  },
+  {
+    "question": "How do I change my email address?",
+    "keywords": ["change email", "update email"],
+    "answer": "You can update your email address from your Account Settings page."
+  },
+  {
+    "question": "How do I change my phone number?",
+    "keywords": ["change phone", "update phone number"],
+    "answer": "Your phone number can be updated from your Profile Settings after verification."
+  },
+  {
+    "question": "How do I update my profile?",
+    "keywords": ["update profile", "edit profile", "account information"],
+    "answer": "Visit your Account Settings to update your personal information."
+  },
+  {
+    "question": "How do I delete my account?",
+    "keywords": ["delete account", "close account", "remove account"],
+    "answer": "You can request permanent account deletion from the Privacy section of your account settings."
+  },
+  {
+    "question": "How do I enable two-factor authentication?",
+    "keywords": ["2fa", "two factor authentication", "security"],
+    "answer": "Enable two-factor authentication from your Security Settings for additional account protection."
+  },
+  {
+    "question": "Is my payment information secure?",
+    "keywords": ["payment security", "secure payment", "card security"],
+    "answer": "Yes. All payment transactions are encrypted using industry-standard security protocols."
+  },
+  {
+    "question": "How is my personal information protected?",
+    "keywords": ["privacy", "personal information", "data protection"],
+    "answer": "We protect customer information using encryption, secure servers and strict access controls."
+  },
+  {
+    "question": "Can I view my purchase history?",
+    "keywords": ["purchase history", "order history", "previous orders"],
+    "answer": "Yes. Your complete purchase history is available in the Orders section of your account."
+  },
+  {
+    "question": "The website is not loading.",
+    "keywords": ["website down", "website not loading", "site unavailable"],
+    "answer": "Please refresh the page, clear your browser cache, or try another browser. If the problem continues, our technical team may be investigating."
+  },
+  {
+    "question": "The mobile app keeps crashing.",
+    "keywords": ["app crash", "mobile app", "application crash"],
+    "answer": "Please update the app to the latest version and restart your device. If the issue persists, contact technical support."
+  },
+  {
+    "question": "The website is slow.",
+    "keywords": ["slow website", "website slow", "loading slowly"],
+    "answer": "Temporary network issues may affect loading speed. Please try again later or switch to another internet connection."
+  },
+  {
+    "question": "I cannot install the product.",
+    "keywords": ["install", "installation", "setup"],
+    "answer": "Please follow the installation guide included with your product or available on our support page."
+  },
+  {
+    "question": "Do you provide installation support?",
+    "keywords": ["installation support", "setup help"],
+    "answer": "Yes. Installation guides and customer support are available for eligible products."
+  },
+  {
+    "question": "How do I update the software?",
+    "keywords": ["software update", "firmware", "update"],
+    "answer": "You can download the latest software update from our official website or through the application's update menu."
+  },
+  {
+    "question": "The software shows an error code.",
+    "keywords": ["error code", "software error", "application error"],
+    "answer": "Please note the error code and contact support. Our team will help diagnose the issue."
+  },
+  {
+    "question": "The product is not compatible with my device.",
+    "keywords": ["compatibility", "compatible", "supported device"],
+    "answer": "Please check the product specifications to verify compatibility before use."
+  },
+  {
+    "question": "How can I contact technical support?",
+    "keywords": ["technical support", "tech support", "support team"],
+    "answer": "You can contact our technical support team through live chat, email, or our customer support hotline."
+  },
+  {
+    "question": "Is technical support available 24/7?",
+    "keywords": ["24/7 support", "support hours"],
+    "answer": "Support hours vary depending on your region. Please visit our Contact page for current availability."
+  },
+  {
+    "question": "Is this product in stock?",
+    "keywords": ["stock", "available", "inventory"],
+    "answer": "Current stock availability is displayed on each product page."
+  },
+  {
+    "question": "When will an out-of-stock item return?",
+    "keywords": ["restock", "back in stock", "available again"],
+    "answer": "Restock dates depend on supplier availability. You can subscribe for stock notifications."
+  },
+  {
+    "question": "Can I reserve an item?",
+    "keywords": ["reserve", "hold product"],
+    "answer": "Reservations are available only for selected products during promotional events."
+  },
+  {
+    "question": "How do I compare products?",
+    "keywords": ["compare", "product comparison"],
+    "answer": "Use the comparison feature available on our product pages to compare specifications."
+  },
+  {
+    "question": "Can you recommend a product?",
+    "keywords": ["recommend product", "suggest product", "best product"],
+    "answer": "Please tell us your budget and requirements, and we'll recommend the most suitable product."
+  },
+  {
+    "question": "Where can I find product specifications?",
+    "keywords": ["specifications", "product details", "features"],
+    "answer": "Detailed specifications are listed on every product page."
+  },
+  {
+    "question": "Does the product include accessories?",
+    "keywords": ["accessories", "box contents", "included items"],
+    "answer": "The package contents are listed in the product description."
+  },
+  {
+    "question": "How long is the warranty?",
+    "keywords": ["warranty", "guarantee", "warranty period"],
+    "answer": "Warranty periods vary by product and are listed on the product page."
+  },
+  {
+    "question": "How do I claim warranty service?",
+    "keywords": ["warranty claim", "claim warranty", "repair warranty"],
+    "answer": "Please submit your proof of purchase and warranty request through our support portal."
+  },
+  {
+    "question": "Does the warranty cover accidental damage?",
+    "keywords": ["accidental damage", "physical damage", "broken by accident"],
+    "answer": "Standard warranties generally do not cover accidental or physical damage unless stated otherwise."
+  },
+  {
+    "question": "Can I extend my warranty?",
+    "keywords": ["extended warranty", "warranty extension"],
+    "answer": "Extended warranty plans are available for selected products."
+  },
+  {
+    "question": "How do I register my product?",
+    "keywords": ["register product", "product registration"],
+    "answer": "You can register your product using its serial number through your online account."
+  },
+  {
+    "question": "Do you sell spare parts?",
+    "keywords": ["spare parts", "replacement parts", "parts"],
+    "answer": "Replacement parts are available for selected products."
+  },
+  {
+    "question": "Can I download the product manual?",
+    "keywords": ["manual", "user guide", "instruction manual"],
+    "answer": "Product manuals are available for download from the product support page."
+  },
+  {
+    "question": "How do I report a product defect?",
+    "keywords": ["product defect", "manufacturing defect", "faulty product"],
+    "answer": "Please contact customer support with your order number and photos of the issue for further assistance."
+  },
+  {
+    "question": "What are your business hours?",
+    "keywords": ["business hours", "opening hours", "working hours"],
+    "answer": "Our customer support team is available Monday through Friday from 9:00 AM to 6:00 PM."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "keywords": ["contact support", "customer service", "help"],
+    "answer": "You can contact us through live chat, email, or our customer support phone number listed on our Contact page."
+  },
+  {
+    "question": "Can I speak to a human agent?",
+    "keywords": ["human agent", "live agent", "representative"],
+    "answer": "Yes. If your issue cannot be resolved automatically, you can request to speak with a customer support representative."
+  },
+  {
+    "question": "Where are your stores located?",
+    "keywords": ["store location", "branches", "physical store"],
+    "answer": "Our store locations are listed on the Store Locator page of our website."
+  },
+  {
+    "question": "Do you have customer support by phone?",
+    "keywords": ["phone support", "call support", "customer hotline"],
+    "answer": "Yes. Our customer support hotline is available during business hours."
+  },
+  {
+    "question": "How do I submit feedback?",
+    "keywords": ["feedback", "suggestion", "review"],
+    "answer": "We welcome your feedback. You can submit it through our Contact Us page or customer satisfaction survey."
+  },
+  {
+    "question": "How do I file a complaint?",
+    "keywords": ["complaint", "report issue", "customer complaint"],
+    "answer": "Please submit your complaint through our support portal with all relevant details so we can investigate."
+  },
+  {
+    "question": "How long does it take to receive a response?",
+    "keywords": ["response time", "reply time", "support response"],
+    "answer": "We aim to respond to all customer inquiries within 24 hours on business days."
+  },
+  {
+    "question": "Do you offer live chat support?",
+    "keywords": ["live chat", "chat support"],
+    "answer": "Yes. Live chat is available during our customer support operating hours."
+  },
+  {
+    "question": "Do you offer email support?",
+    "keywords": ["email support", "support email"],
+    "answer": "Yes. You can contact us by email, and we typically respond within one business day."
+  },
+  {
+    "question": "How do I subscribe to your newsletter?",
+    "keywords": ["newsletter", "subscribe", "email updates"],
+    "answer": "You can subscribe by entering your email address at the bottom of our website."
+  },
+  {
+    "question": "How do I unsubscribe from emails?",
+    "keywords": ["unsubscribe", "stop emails", "email preferences"],
+    "answer": "Click the Unsubscribe link at the bottom of any promotional email or update your email preferences in your account."
+  },
+  {
+    "question": "Do you have a loyalty program?",
+    "keywords": ["loyalty program", "reward points", "membership"],
+    "answer": "Yes. Eligible customers earn reward points on qualifying purchases."
+  },
+  {
+    "question": "How do I redeem reward points?",
+    "keywords": ["redeem points", "reward points", "loyalty rewards"],
+    "answer": "Reward points can be redeemed during checkout on eligible purchases."
+  },
+  {
+    "question": "How do subscriptions work?",
+    "keywords": ["subscription", "membership plan", "subscribe"],
+    "answer": "Subscriptions renew automatically until cancelled. You can manage your subscription from your account settings."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "keywords": ["cancel subscription", "end membership", "stop subscription"],
+    "answer": "You can cancel your subscription at any time through your Account Settings."
+  },
+  {
+    "question": "Will I receive renewal reminders?",
+    "keywords": ["renewal reminder", "subscription renewal"],
+    "answer": "Yes. Renewal reminder emails are sent before your subscription renews."
+  },
+  {
+    "question": "How do I change my subscription plan?",
+    "keywords": ["upgrade subscription", "downgrade subscription", "change plan"],
+    "answer": "Subscription plans can be upgraded or downgraded from your account settings."
+  },
+  {
+    "question": "What is your privacy policy?",
+    "keywords": ["privacy policy", "privacy", "personal data"],
+    "answer": "Our Privacy Policy explains how we collect, use and protect your personal information."
+  },
+  {
+    "question": "Do you share my personal information?",
+    "keywords": ["share data", "personal information", "customer data"],
+    "answer": "We only share customer information as described in our Privacy Policy or when required by law."
+  },
+  {
+    "question": "How can I request my personal data?",
+    "keywords": ["request data", "download data", "my information"],
+    "answer": "You may request a copy of your personal information by contacting our privacy team."
+  },
+  {
+    "question": "Can I delete my personal information?",
+    "keywords": ["delete data", "erase information", "privacy request"],
+    "answer": "You may request deletion of your personal information, subject to applicable legal requirements."
+  },
+  {
+    "question": "Where can I read your Terms and Conditions?",
+    "keywords": ["terms", "terms and conditions", "legal"],
+    "answer": "Our Terms and Conditions are available on our website and describe the rules governing our services."
+  },
+  {
+    "question": "Is my information secure?",
+    "keywords": ["security", "safe", "secure account"],
+    "answer": "Yes. We use industry-standard encryption and security practices to help protect customer information."
+  },
+  {
+    "question": "I need more help.",
+    "keywords": ["need help", "additional support", "more assistance"],
+    "answer": "We're here to help. If your issue hasn't been resolved, please contact our customer support team or request a human agent for further assistance."
+  }
+]
